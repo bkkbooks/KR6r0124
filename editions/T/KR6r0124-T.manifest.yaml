@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6r0124/T/v1
+canonical_location: https://kanripo.org/bkk/KR6r0124/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋迦牟尼如來像法滅盡之記
+  identifiers:
+    krp: KR6r0124
+    cbeta: T51n2090
+    cbeta_old_id: T51n2090
+    authorityid: CA0003118
+    json_key: T2090
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T51/T51n2090.xml
+    old_id: T51n2090
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0124_000-T.yaml, hash: 'sha256:2cb6dbfbdd43dca74a1eed050ddc2513132cd6f9ef31db0c0f1f5008395c38c9'}
+  - {seq: 1, filename: KR6r0124_001-T.yaml, hash: 'sha256:94720000d5e713690ea0eee6e5adcbea14414e0b833dd43dc2bc27e4b94f7ace'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0124_000-T.markers.yaml, hash: 'sha256:cd072626271d6cc8fb70e35261e67552c58d9ebd5c5ba18462169140b9ff7cf9'}
+  - {seq: 1, role: markers, filename: assets/KR6r0124_001-T.markers.yaml, hash: 'sha256:21547ba3742f1538ad314b826c4f9980201989de4af0125d906cddac8b01d356'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0124_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2277
+  label: 釋迦牟尼如來像法滅盡之記
+  type: juan
+  level: 1
+hash: sha256:508e42e7bc3e0d6205662e00119b8b7e3e9c1ad40043ef35e45f557f4328fe97

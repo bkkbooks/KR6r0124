@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0124/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋迦牟尼如來像法滅盡之記
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T51/T51n2090.xml
+    old_id: T51n2090
+hash: sha256:2cb6dbfbdd43dca74a1eed050ddc2513132cd6f9ef31db0c0f1f5008395c38c9
