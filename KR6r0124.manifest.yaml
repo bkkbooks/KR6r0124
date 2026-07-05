@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0124_000.yaml, hash: 'sha256:2cb6dbfbdd43dca74a1eed050ddc2513132cd6f9ef31db0c0f1f5008395c38c9'}
-  - {seq: 1, filename: KR6r0124_001.yaml, hash: 'sha256:68c14a2d526c75ee897cb7bba3cf0452b2ff85b380b98b03ac222bd2cda1adae'}
+  - {seq: 1, filename: KR6r0124_001.yaml, hash: 'sha256:94720000d5e713690ea0eee6e5adcbea14414e0b833dd43dc2bc27e4b94f7ace'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6r0124_001.markers.yaml, hash: 'sha256:13b4165ced067e2c1eac5864f96ab4cf7c54ffb540bbcff6a7de5cac95583d6c'}
+  - {seq: 0, role: markers, filename: assets/KR6r0124_000.markers.yaml, hash: 'sha256:6c954a7de82ad24cef989e6b258c1815dfdceda80e677eec8ac8e9cf1ea98bc5'}
+  - {seq: 1, role: markers, filename: assets/KR6r0124_001.markers.yaml, hash: 'sha256:448885e50f8b005670216302915e45d4014f038d3fae435b66283a5766014479'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 釋迦牟尼如來像法滅盡之記
   type: juan
   level: 1
-hash: sha256:0f9024e9afea337d6858304370b64e680282197aeb283564f56bd6436a5b578b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5bcd8793a0da63ec100af4df9a4ecaf9b052734f8dc3814218b3da0353bb6381
